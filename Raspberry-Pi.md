@@ -1,3 +1,4 @@
+# Raspberry Pi Documentation
 ## 1. Camera setup [Frederico]
 
 * Camera connection
