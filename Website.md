@@ -5,5 +5,3 @@
   + Digital Ocean Droplet
   + http://drone.nulldivision.com
   + 512MB RAM, 20GB SSD
-
->! Spoiler text
