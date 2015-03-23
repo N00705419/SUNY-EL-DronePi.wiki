@@ -11,11 +11,26 @@
 * http://www.raspberrypi.org/documentation/usage/camera/raspicam/raspistill.md
 
 ## 2. GPS setup [Nateena]
-* Camera Connection
-* Configuration
+* GPS Connection using UART
+* Wiring
     + connect Vin on GPS module to 3.3V or (5V) on the PI header. Connect both GND
     + connect TX on the GPS to the RDX on Pi header.
     + connect RX on the GPS to the TXD on PI header.
+* Configuration
+    + sudo nano /boot/cmdline.txt
+        + replace the file with:
+            + dwc_otg.lpm_enable=0 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline rootwait
+    + sudo nano /etc/inittab
+        + At the bottom of this file comment the following line with the number sign(#):
+            + T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100
+    + reboot your pi
+    + Restart the gpsd and make it use the UART instead of the USB with the following code:
+        + sudo killall gpsd
+        + sudo gpsd /dev/ttyAMA0 -F /var/run/gpsd.sock
+    + To test the GPS module, write the following code
+        + cgps -s
+
+* The GPS module could not find a signal. May due to the fact that it was indoor.
 
 ####Ref:
-*https://learn.adafruit.com/adafruit-ultimate-gps-on-the-raspberry-pi/using-uart-instead-of-usb
+* https://learn.adafruit.com/adafruit-ultimate-gps-on-the-raspberry-pi/using-uart-instead-of-usb
