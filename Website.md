@@ -12,3 +12,4 @@
 * Software
   + OS: Ubuntu 14.10 x64
   + Web Server: nginx 1.6.2
+  + http://dploy.io - Upload GitHub commits to server.
