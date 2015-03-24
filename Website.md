@@ -15,11 +15,11 @@
   + http://dploy.io - Upload GitHub commits to server.
 
 ##2. Website Code [Andrew]
-*Pages
- +Homepage(index.html)
- +Map page(map.html)
- +More to come possible
+* Pages
+ + Homepage(index.html)
+ + Map page(map.html)
+ + More to come possible, but shouldn't be required.
 
-*Content
- +Homepage- Link to map page, main objective to show off the project's implementation, and what the project has done
- +Map- show a Google Map with overlays of the images the Pi that is taking pictures will be taking during its flight.
+* Content
+ + Homepage- Link to map page, main objective to show off the project's implementation, and what the project has done
+ + Map- show a Google Map with overlays of the images the Pi that is taking pictures will be taking during its flight.
