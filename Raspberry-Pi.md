@@ -11,7 +11,7 @@
 * http://www.raspberrypi.org/documentation/usage/camera/raspicam/raspistill.md
 
 ## 2. GPS setup [Nateena]
-* GPS Connection using UART
+* GPS Connection using UART.The way I implement it was using the UART instead of a USB to TTL adapter cable because I had already used both of my USB ports.
 * Wiring
     + connect Vin on GPS module to 3.3V or (5V) on the PI header. Connect both GND
     + connect TX on the GPS to the RDX on Pi header.
@@ -30,7 +30,7 @@
     + To test the GPS module, write the following code
         + cgps -s
 
-* The GPS module could not find a signal. May due to the fact that it was indoor.
+* The GPS module could not find a signal. This may due to the fact that it was indoor.  
 
 ####Ref:
 * https://learn.adafruit.com/adafruit-ultimate-gps-on-the-raspberry-pi/using-uart-instead-of-usb
