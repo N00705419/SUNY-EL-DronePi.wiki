@@ -30,7 +30,7 @@
     + To test the GPS module, write the following code
         + cgps -s
 
-* The GPS module could not find a signal. This may due to the fact that it was indoor.  
+* The GPS module could not find a signal. This may due to the fact that the module was indoor.  
 
 ####Ref:
 * https://learn.adafruit.com/adafruit-ultimate-gps-on-the-raspberry-pi/using-uart-instead-of-usb
