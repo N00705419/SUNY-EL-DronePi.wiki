@@ -22,4 +22,4 @@
 
 * Content
  + Homepage- Link to map page, main objective to show off the project's implementation, and what the project has done
- + Map- show a Google Map with overlays of the images the Pi that is taking pictures will be taking during its flight.
+ + Map- ***CURRENTLY GOOGLE MAPS API KEY NOT WORKING*** show a Google Map with overlays of the images the Pi that is taking pictures will be taking during its flight.
