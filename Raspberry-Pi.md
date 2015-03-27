@@ -34,3 +34,10 @@
 
 ####Ref:
 * https://learn.adafruit.com/adafruit-ultimate-gps-on-the-raspberry-pi/using-uart-instead-of-usb
+
+## 3. Camera Program [Frederico]
+
+
+
+####Ref:
+* http://www.raspberrypi.org/documentation/raspbian/applications/camera.md
