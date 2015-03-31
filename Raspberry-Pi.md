@@ -47,6 +47,9 @@
 
 ## 4. GPS Program [Chris,Eric,Nateena]
 
+####Ref:
+* http://www.danmandle.com/blog/getting-gpsd-to-work-with-python/
+
 ## 5. Main Program [Frederico, Chris]
 
 * file https://github.com/N00705419/SUNY-EL-DronePi/blob/master/code/main.py
