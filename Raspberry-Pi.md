@@ -45,7 +45,7 @@
 ####Ref:
 * http://www.raspberrypi.org/documentation/raspbian/applications/camera.md
 
-## 4. GPS Program [Chris]
+## 4. GPS Program [Chris,Eric,Nateena]
 
 ## 5. Main Program [Frederico, Chris]
 
