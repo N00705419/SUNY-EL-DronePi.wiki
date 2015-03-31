@@ -37,7 +37,27 @@
 
 ## 3. Camera Program [Frederico]
 
+* file https://github.com/N00705419/SUNY-EL-DronePi/blob/master/code/camera.py
 
+* When instantiated, the class creates an img/ directory, if it deos not exist.
+* Method takePicture receives a string with all the camera options available at http://www.raspberrypi.org/documentation/raspbian/applications/camera.md , takes a picture and logs to the log.txt file
 
 ####Ref:
 * http://www.raspberrypi.org/documentation/raspbian/applications/camera.md
+
+## 4. GPS Program [Chris]
+
+## 5. Main Program [Frederico, Chris]
+
+* file https://github.com/N00705419/SUNY-EL-DronePi/blob/master/code/main.py
+
+* Methods:
+    - triggerCamera: receives a dictionary with gps data with format
+        gpsData {
+            'latitude',
+            'longitude',
+            'altitude'
+        }
+        and add that information to the set of options to be sended to the cameraa program.
+    - formatGpsData: Receives the latitude, longitude and altitude with the original format from gps reading and converts to the camera options required format required format sample: latitude or longitude: '-33/1,66/1,451/100' Altitude: 71.2/10
+* this program keeps reading the information from the gps and when it one of the coordinates + a margin of tolerance is reached, it triggers the method triggerCamera.
