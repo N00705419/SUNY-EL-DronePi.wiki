@@ -28,4 +28,3 @@
 
 * [5. Execution Analysis](https://github.com/N00705419/SUNY-EL-DronePi/wiki/5.-Execution-Annalisys)
 
-* [6. Goals for the next 3 4 weeks](https://github.com/N00705419/SUNY-EL-DronePi/wiki/6.-Goals-for-the-next-3-4-weeks)
