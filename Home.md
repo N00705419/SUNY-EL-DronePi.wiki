@@ -2,11 +2,11 @@
 
 > Members of the Drone Team:
 * Nateena Ramnarine
-* Franz
-* Federico
-* Andrew
-* Eric 
-* Chris
+* Franz Vezuli
+* Federico Castro
+* Andrew Haaland
+* Eric  Meah
+* Christopher Santos
 
 ***
 
