@@ -8,6 +8,8 @@
 * Eric  Meah
 * Christopher Santos
 
+![](http://drone.nulldivision.com/www/images/group-pic.jpg "Arducopter 3DR Hexa B +")
+
 ***
 
 #Document contents
